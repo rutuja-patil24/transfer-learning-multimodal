@@ -101,6 +101,4 @@ Classifies chest X-rays as **normal** or **pneumonia** (5,216 training images, 6
 
 ---
 
-<div align="center">
-<sub>Built as part of CMPE 258 (Deep Learning) · MS Software Engineering · San José State University · Spring 2025</sub>
-</div>
+
